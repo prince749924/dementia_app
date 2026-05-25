@@ -1,0 +1,6 @@
+pandas==2.3.3
+numpy==2.3.4
+scikit-learn==1.6.1
+joblib==1.5.3
+gradio==6.10.0
+matplotlib==3.10.7

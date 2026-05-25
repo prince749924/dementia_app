@@ -1,0 +1,7 @@
+Model,Model Type,Accuracy,Precision,Recall,F1 Score
+Random Forest,Classical ML,1.0,1.0,1.0,1.0
+Logistic Regression,Classical ML,0.9867,0.987,0.9867,0.9867
+SVM,Classical ML,0.9867,0.987,0.9867,0.9867
+ANN,Deep Learning,0.9867,0.987,0.9867,0.9867
+Decision Tree,Classical ML,0.9733,0.9747,0.9733,0.9733
+Deep Neural Network,Deep Learning,0.7733,0.8434,0.7733,0.7602
